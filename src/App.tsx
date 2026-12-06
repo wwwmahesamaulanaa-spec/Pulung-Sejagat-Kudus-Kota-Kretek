@@ -61,7 +61,7 @@ export default function App() {
           id="beranda"
           className="max-w-7xl mx-auto px-6 lg:px-10 pt-10 pb-16 lg:pt-14 lg:pb-20"
         >
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-stretch">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
             {/* Left Copy Column */}
             <div className="lg:col-span-6 flex flex-col justify-between py-2 space-y-8">
               <div className="space-y-6">
@@ -94,12 +94,12 @@ export default function App() {
 
             {/* Right Editorial Hero Visual */}
             <div className="lg:col-span-6">
-              <div className="relative w-full h-full min-h-[280px] lg:min-h-[440px] bg-[#181714] border border-[#F3EFE6]/12 overflow-hidden">
+              <div className="relative w-full bg-[#181714] border border-[#F3EFE6]/12 overflow-hidden">
                 <img
                   src={HERO_IMAGE}
                   alt="Suasana Kudus Kota Kretek dan Menara Kudus dengan papan reklame Pulung Sejagat"
                   referrerPolicy="no-referrer"
-                  className="w-[743.667px] h-[338.667px] object-cover"
+                  className="w-full h-auto block"
                 />
                 <div
                   className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/55 via-transparent to-transparent"
